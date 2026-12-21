@@ -286,7 +286,7 @@ def main():
             f.write(draw(cal, theme, today))
     with open(os.path.join(outdir, "contributions-3d.svg"), "w") as f:
         f.write(draw_3d(cal, today))
-    with open(os.path.join(outdir, "contributions-3d-spin.svg"), "w") as f:
+    with open(os.path.join(outdir, "contributions-3d-turntable.svg"), "w") as f:
         f.write(draw_3d_spin(cal, today))
 
 
