@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Justin Lo, drawn as a die shot: floorplan blocks for PCIe DMA at Altera, HPVDT, the RC rover, the FPGA synth, Healfy, a music cache, and a Man United coprocessor that is still being debugged" width="100%">
+  <img src="assets/header.svg" alt="Justin Lo, drawn as a die shot: RTL Systems Architect at Altera, Embedded Systems at EDL, Head of Electronics at UofT HPVDT, plus Healfy, the RC rover, the FPGA synth and the squat judge" width="100%">
 </p>
 
 <p align="center">
@@ -11,8 +11,6 @@
 Hi, I'm Justin. I study electrical and computer engineering at U of T, and this year I'm on PEY at **Altera**, writing RTL for a PCIe Gen4 DMA engine on Agilex 5. Before that I spent a summer at Engineering Design Lab building a 6-layer cellular telemetry board and its Zephyr firmware for electric vehicles.
 
 Most of what I make ends up as a board, a bitstream, or both. On campus I lead electronics on the Human Powered Vehicle Design Team. Off the clock it's alto sax, dragon boat, the gym, and watching Manchester United find new ways to lose.
-
-<a href="https://www.justinchlo.ca"><img src="assets/website-card.svg" alt="My website, justinchlo.ca: build logs, board photos, the HPVDT bikes, and the long version of everything below" width="100%"></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
