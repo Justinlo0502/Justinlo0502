@@ -1,52 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280" role="img" aria-label="Justin Lo - digital design, FPGA, PCB and embedded">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280" role="img" aria-label="Justin Lo. RTL at Altera, electronics at HPVDT, alto sax on weekends.">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1f17"/>
-      <stop offset="1" stop-color="#071018"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#3ddc97"/>
-      <stop offset="1" stop-color="#4cc9f0"/>
-    </linearGradient>
     <style>
-      .title { font: 700 56px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f2f7f5; }
-      .sub { font: 400 22px 'Consolas', 'Courier New', monospace; fill: #9fb8ad; }
-      .tag { font: 400 20px 'Consolas', 'Courier New', monospace; fill: url(#accent); }
-      .trace { fill: none; stroke: #3ddc97; stroke-width: 2; opacity: .35; stroke-linecap: round; stroke-linejoin: round; }
-      .pad { fill: #3ddc97; opacity: .55; }
-      .pulse { fill: none; stroke: #4cc9f0; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 40 960; opacity: .9;
-               animation: run 5s linear infinite; }
-      .pulse.b { animation-duration: 7s; animation-delay: -2s; stroke: #3ddc97; }
-      .pulse.c { animation-duration: 6s; animation-delay: -4s; }
+      .title { font: 900 64px 'Arial Black', 'Helvetica Neue', Arial, sans-serif; fill: #1d1b18; letter-spacing: -1px; }
+      .sub { font: 400 18px ui-monospace, 'SFMono-Regular', Consolas, 'Courier New', monospace; fill: #615b52; }
+      .tag { font: 400 19px ui-monospace, 'SFMono-Regular', Consolas, 'Courier New', monospace; fill: #b4573a; }
+      .trace { fill: none; stroke: #2c3a63; stroke-width: 2; opacity: .22; stroke-linecap: round; stroke-linejoin: round; }
+      .pad { fill: #f4efe6; stroke: #2c3a63; stroke-width: 2; opacity: .5; }
+      .pulse { fill: none; stroke: #b4573a; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 36 964; opacity: .85;
+               animation: run 6s linear infinite; }
+      .pulse.b { animation-duration: 8s; animation-delay: -3s; stroke: #d9a948; }
+      .pulse.c { animation-duration: 7s; animation-delay: -5s; stroke: #4f5f47; }
       @keyframes run { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } }
-      .cursor { animation: blink 1s steps(1) infinite; fill: #4cc9f0; }
-      @keyframes blink { 50% { opacity: 0; } }
-      .line { opacity: 0; animation: show 12s infinite; }
-      .l1 { animation-delay: 0s; } .l2 { animation-delay: 3s; } .l3 { animation-delay: 6s; } .l4 { animation-delay: 9s; }
-      @keyframes show { 0% {opacity:0} 3% {opacity:1} 22% {opacity:1} 25% {opacity:0} 100% {opacity:0} }
-      @media (prefers-reduced-motion: reduce) { .pulse, .cursor, .line { animation: none; } .l1 { opacity: 1; } }
+      .line { opacity: 0; animation: show 15s infinite; }
+      .l1 { animation-delay: 0s; } .l2 { animation-delay: 3s; } .l3 { animation-delay: 6s; } .l4 { animation-delay: 9s; } .l5 { animation-delay: 12s; }
+      @keyframes show { 0% {opacity:0} 2% {opacity:1} 18% {opacity:1} 20% {opacity:0} 100% {opacity:0} }
+      @media (prefers-reduced-motion: reduce) { .pulse, .line { animation: none; } .l1 { opacity: 1; } }
     </style>
   </defs>
-  <rect width="1000" height="280" rx="14" fill="url(#bg)"/>
+  <rect width="1000" height="280" rx="14" fill="#ebe6dc"/>
+  <rect x="10" y="10" width="980" height="260" rx="8" fill="none" stroke="#d3ccbf" stroke-width="1.5"/>
 
-  <!-- PCB-style traces -->
-  <path id="t1" class="trace" d="M0 60 H300 L330 90 H620 L650 60 H1000"/>
-  <path id="t2" class="trace" d="M0 220 H220 L250 190 H560 L590 220 H1000"/>
-  <path id="t3" class="trace" d="M700 0 V110 L730 140 H1000"/>
-  <circle class="pad" cx="300" cy="60" r="5"/><circle class="pad" cx="650" cy="60" r="5"/>
-  <circle class="pad" cx="220" cy="220" r="5"/><circle class="pad" cx="590" cy="220" r="5"/>
-  <circle class="pad" cx="700" cy="110" r="5"/>
+  <!-- traces, routed around the words like on a real board -->
+  <path id="t1" class="trace" d="M560 0 V40 L590 70 H1000"/>
+  <path id="t2" class="trace" d="M0 250 H420 L450 220 H700 L730 250 H1000"/>
+  <path id="t3" class="trace" d="M760 70 V140 L790 170 H1000"/>
+  <circle class="pad" cx="590" cy="70" r="5"/><circle class="pad" cx="760" cy="70" r="5"/>
+  <circle class="pad" cx="450" cy="220" r="5"/><circle class="pad" cx="700" cy="220" r="5"/>
+  <circle class="pad" cx="790" cy="170" r="5"/>
   <use href="#t1" class="pulse"/>
   <use href="#t2" class="pulse b"/>
   <use href="#t3" class="pulse c"/>
 
-  <text x="60" y="130" class="title">Justin Lo</text>
-  <text x="62" y="170" class="sub">ECE @ University of Toronto</text>
+  <!-- a tiny QFP, because every board needs a chip -->
+  <g transform="translate(850 92)" opacity=".75">
+    <rect x="0" y="0" width="56" height="56" rx="3" fill="#1d1b18"/>
+    <circle cx="9" cy="9" r="3" fill="#615b52"/>
+    <g fill="#b4573a">
+      <rect x="8" y="-8" width="4" height="8"/><rect x="18" y="-8" width="4" height="8"/><rect x="28" y="-8" width="4" height="8"/><rect x="38" y="-8" width="4" height="8"/>
+      <rect x="8" y="56" width="4" height="8"/><rect x="18" y="56" width="4" height="8"/><rect x="28" y="56" width="4" height="8"/><rect x="38" y="56" width="4" height="8"/>
+      <rect x="-8" y="8" width="8" height="4"/><rect x="-8" y="18" width="8" height="4"/><rect x="-8" y="28" width="8" height="4"/><rect x="-8" y="38" width="8" height="4"/>
+      <rect x="56" y="8" width="8" height="4"/><rect x="56" y="18" width="8" height="4"/><rect x="56" y="28" width="8" height="4"/><rect x="56" y="38" width="8" height="4"/>
+    </g>
+    <text x="28" y="34" text-anchor="middle" style="font: 700 9px ui-monospace, Consolas, monospace; fill: #ebe6dc">JL-0502</text>
+  </g>
 
-  <g transform="translate(62 218)">
-    <text class="tag line l1">&gt; FPGA &amp; digital design</text>
-    <text class="tag line l2">&gt; RISC-V multicore on DE1-SoC</text>
-    <text class="tag line l3">&gt; PCB design + STM32 firmware</text>
-    <text class="tag line l4">&gt; HPVDT: human-powered speed</text>
+  <text x="58" y="122" class="title">Justin Lo</text>
+  <text x="61" y="156" class="sub">ece @ uoft · toronto</text>
+
+  <g transform="translate(61 202)">
+    <text class="tag line l1">&gt; writing pcie dma rtl at altera</text>
+    <text class="tag line l2">&gt; head of electronics, hpvdt</text>
+    <text class="tag line l3">&gt; boards that blink, roll and race</text>
+    <text class="tag line l4">&gt; alto sax, flute, guitar</text>
+    <text class="tag line l5">&gt; man united fan. it's not easy.</text>
   </g>
 </svg>
