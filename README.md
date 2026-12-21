@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/die.svg" alt="Justin Lo, drawn as a die shot: RTL Systems Architect at Altera, Embedded Systems at EDL, Head of Electronics at UofT HPVDT, plus Healfy, the RC rover, the FPGA synth and the squat judge" width="100%">
+  <img src="assets/floorplan.svg" alt="Justin Lo drawn as a chip floorplan: Justin is the core, and around it on a ring bus sit RTL Systems Architect at Altera, Embedded Systems at EDL, Head of Electronics at UofT HPVDT, Healfy, the RC rover, the FPGA synth, the squat judge and the SSB demodulator" width="100%">
 </p>
 
 <p align="center">

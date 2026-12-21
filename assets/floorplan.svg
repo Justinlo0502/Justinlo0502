@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" role="img" aria-label="Justin Lo drawn as a chip floorplan. The core in the middle is Justin; around it on a ring bus sit RTL Systems Architect at Altera, Embedded Systems at EDL, Head of Electronics at UofT HPVDT, Healfy, the RC rover, the FPGA synth, the squat judge and the SSB demodulator.">
+<defs><style>
+.l{font:700 10.5px ui-monospace,'SFMono-Regular',Consolas,monospace;letter-spacing:.5px;fill:#efe6cf}
+.s{font:400 9px ui-monospace,'SFMono-Regular',Consolas,monospace;letter-spacing:.3px;fill:#efe6cf;opacity:.68}
+.n{font:900 46px 'Arial Black','Helvetica Neue',Arial,sans-serif;letter-spacing:2px;fill:#f3e9cf}
+.t{font:400 11px ui-monospace,'SFMono-Regular',Consolas,monospace;letter-spacing:2px;fill:#c2b596}
+.m{font:400 8.5px ui-monospace,'SFMono-Regular',Consolas,monospace;letter-spacing:1px;fill:#8a7f68}
+.bus{fill:none;stroke:#c9a24a;opacity:.5}
+.p{fill:none;stroke-width:3;stroke-linecap:round;animation:run linear infinite}
+.r{fill:none;stroke-width:3;stroke-linecap:round;animation:rev linear infinite}
+@keyframes run{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes rev{from{stroke-dashoffset:0}to{stroke-dashoffset:100}}
+@media (prefers-reduced-motion: reduce){.p,.r{animation:none}}
+</style>
+<pattern id="cells" width="6" height="5" patternUnits="userSpaceOnUse"><rect width="6" height="1.3" fill="#fff" opacity=".07"/><rect y="1.3" width="2" height="3.7" fill="#fff" opacity=".035"/></pattern>
+<pattern id="sram" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="3.6" height="3.6" x=".7" y=".7" fill="#fff" opacity=".12"/></pattern>
+<pattern id="diag" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.4" height="7" fill="#fff" opacity=".08"/></pattern>
+<linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2340"/><stop offset="1" stop-color="#1a2a33"/></linearGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".05"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#9a7cff" stop-opacity=".06"/></linearGradient>
+</defs>
+<rect width="1000" height="360" rx="14" fill="#0e0f13"/>
+<rect x="14" y="12" width="972" height="336" rx="4" fill="#191b24" stroke="#3b3a33" stroke-width="2"/>
+<rect x="19" y="17" width="962" height="326" fill="none" stroke="#6b5a2e" stroke-width="1.1" opacity=".8"/>
+<rect x="42" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="42" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="64" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="64" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="86" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="86" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="108" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="108" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="130" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="130" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="152" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="152" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="174" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="174" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="196" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="196" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="218" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="218" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="240" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="240" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="262" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="262" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="284" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="284" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="306" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="306" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="328" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="328" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="350" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="350" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="372" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="372" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="394" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="394" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="416" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="416" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="438" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="438" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="460" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="460" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="482" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="482" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="504" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="504" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="526" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="526" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="548" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="548" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="570" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="570" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="592" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="592" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="614" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="614" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="636" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="636" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="658" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="658" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="680" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="680" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="702" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="702" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="724" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="724" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="746" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="746" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="768" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="768" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="790" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="790" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="812" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="812" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="834" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="834" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="856" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="856" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="878" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="878" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="900" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="900" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="922" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="922" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="944" y="23" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="944" y="329" width="12" height="8" fill="#c9a24a" opacity=".85"/>
+<rect x="25" y="42" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="967" y="42" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="25" y="64" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="967" y="64" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="25" y="86" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="967" y="86" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="25" y="108" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="967" y="108" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="25" y="130" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="967" y="130" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="25" y="152" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="967" y="152" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="25" y="174" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="967" y="174" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="25" y="196" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="967" y="196" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="25" y="218" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="967" y="218" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="25" y="240" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="967" y="240" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="25" y="262" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="967" y="262" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="25" y="284" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="967" y="284" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="25" y="306" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<rect x="967" y="306" width="8" height="12" fill="#c9a24a" opacity=".85"/>
+<path d="M316 96 H684 V264 H316 Z" fill="none" stroke="#c9a24a" stroke-width="5" opacity=".18"/>
+<path d="M316 96 H684 V264 H316 Z" fill="none" stroke="#c9a24a" stroke-width="1" opacity=".55"/>
+<path d="M380 96 V112" class="bus" stroke-width="2"/>
+<path d="M380 248 V264" class="bus" stroke-width="2"/>
+<path d="M500 96 V112" class="bus" stroke-width="2"/>
+<path d="M500 248 V264" class="bus" stroke-width="2"/>
+<path d="M620 96 V112" class="bus" stroke-width="2"/>
+<path d="M620 248 V264" class="bus" stroke-width="2"/>
+<path d="M316 150 H330" class="bus" stroke-width="2"/>
+<path d="M670 150 H684" class="bus" stroke-width="2"/>
+<path d="M316 210 H330" class="bus" stroke-width="2"/>
+<path d="M670 210 H684" class="bus" stroke-width="2"/>
+<path d="M262 108 H316" class="bus" stroke-width="6" />
+<path d="M33 70 H50" class="bus" stroke-width="1.5"/>
+<path d="M33 92 H50" class="bus" stroke-width="1.5"/>
+<path d="M33 114 H50" class="bus" stroke-width="1.5"/>
+<rect x="50" y="58" width="212" height="100" fill="#2c2550"/><rect x="50" y="58" width="212" height="100" fill="url(#cells)"/><rect x="50" y="58" width="212" height="100" fill="none" stroke="#fff" stroke-opacity=".16"/>
+<text x="59" y="75" class="l">RTL SYSTEMS ARCHITECT</text>
+<text x="59" y="88" class="s">@ altera</text>
+<text x="59" y="100" class="s">pcie gen4 dma · agilex 5</text>
+<path d="M262 250 H316" class="bus" stroke-width="6" />
+<path d="M33 224 H50" class="bus" stroke-width="1.5"/>
+<path d="M33 246 H50" class="bus" stroke-width="1.5"/>
+<path d="M33 268 H50" class="bus" stroke-width="1.5"/>
+<rect x="50" y="200" width="212" height="100" fill="#1f4245"/><rect x="50" y="200" width="212" height="100" fill="url(#sram)"/><rect x="50" y="200" width="212" height="100" fill="none" stroke="#fff" stroke-opacity=".16"/>
+<text x="59" y="217" class="l">EMBEDDED SYSTEMS</text>
+<text x="59" y="230" class="s">@ edl</text>
+<text x="59" y="242" class="s">cellular telemetry · zephyr</text>
+<path d="M738 108 H684" class="bus" stroke-width="6" />
+<path d="M950 70 H967" class="bus" stroke-width="1.5"/>
+<path d="M950 92 H967" class="bus" stroke-width="1.5"/>
+<path d="M950 114 H967" class="bus" stroke-width="1.5"/>
+<rect x="738" y="58" width="212" height="100" fill="#4b3d18"/><rect x="738" y="58" width="212" height="100" fill="url(#cells)"/><rect x="738" y="58" width="212" height="100" fill="none" stroke="#fff" stroke-opacity=".16"/>
+<text x="747" y="75" class="l">HEAD OF ELECTRONICS</text>
+<text x="747" y="88" class="s">@ uoft hpvdt</text>
+<text x="747" y="100" class="s">speedbike boards · CAN</text>
+<path d="M738 250 H684" class="bus" stroke-width="6" />
+<path d="M950 224 H967" class="bus" stroke-width="1.5"/>
+<path d="M950 246 H967" class="bus" stroke-width="1.5"/>
+<path d="M950 268 H967" class="bus" stroke-width="1.5"/>
+<rect x="738" y="200" width="212" height="100" fill="#3a2236"/><rect x="738" y="200" width="212" height="100" fill="url(#diag)"/><rect x="738" y="200" width="212" height="100" fill="none" stroke="#fff" stroke-opacity=".16"/>
+<text x="747" y="217" class="l">HEALFY</text>
+<text x="747" y="230" class="s">ai training coach</text>
+<text x="747" y="242" class="s">next.js · claude</text>
+<path d="M416 84 V96" class="bus" stroke-width="6" />
+<rect x="338" y="34" width="156" height="50" fill="#22343f"/><rect x="338" y="34" width="156" height="50" fill="url(#sram)"/><rect x="338" y="34" width="156" height="50" fill="none" stroke="#fff" stroke-opacity=".16"/>
+<text x="347" y="51" class="l">RC_ROVER</text>
+<text x="347" y="64" class="s">stm32f446 controller</text>
+<path d="M584 84 V96" class="bus" stroke-width="6" />
+<rect x="506" y="34" width="156" height="50" fill="#2c2550"/><rect x="506" y="34" width="156" height="50" fill="url(#diag)"/><rect x="506" y="34" width="156" height="50" fill="none" stroke="#fff" stroke-opacity=".16"/>
+<text x="515" y="51" class="l">FPGA_SYNTH</text>
+<text x="515" y="64" class="s">12-voice verilog</text>
+<path d="M416 276 V264" class="bus" stroke-width="6" />
+<rect x="338" y="276" width="156" height="50" fill="#1f4245"/><rect x="338" y="276" width="156" height="50" fill="url(#cells)"/><rect x="338" y="276" width="156" height="50" fill="none" stroke="#fff" stroke-opacity=".16"/>
+<text x="347" y="293" class="l">SQUAT_JUDGE</text>
+<text x="347" y="306" class="s">nios v · vga</text>
+<path d="M584 276 V264" class="bus" stroke-width="6" />
+<rect x="506" y="276" width="156" height="50" fill="#4a2c22"/><rect x="506" y="276" width="156" height="50" fill="url(#diag)"/><rect x="506" y="276" width="156" height="50" fill="none" stroke="#fff" stroke-opacity=".16"/>
+<text x="515" y="293" class="l">SSB_DEMOD</text>
+<text x="515" y="306" class="s">20 m sideband radio</text>
+<rect x="330" y="112" width="340" height="136" fill="url(#core)"/>
+<rect x="330" y="112" width="340" height="136" fill="url(#cells)"/>
+<rect x="330" y="112" width="340" height="136" fill="none" stroke="#c9a24a" stroke-width="1.5" opacity=".9"/>
+<text x="339" y="127" class="m">CORE0</text>
+<text x="661" y="127" class="m" text-anchor="end">JL-0502 · REV B · 2026</text>
+<text x="500" y="190" class="n" text-anchor="middle">JUSTIN LO</text>
+<text x="500" y="214" class="t" text-anchor="middle">ECE · UNIVERSITY OF TORONTO</text>
+<text x="500" y="230" class="t" text-anchor="middle">RTL · FPGA · PCB · FIRMWARE</text>
+<path d="M316 96 H684 V264 H316 Z" pathLength="100" class="p" stroke="#f2c14e" stroke-dasharray="3 100" style="animation-duration:9s;animation-delay:0s"/>
+<path d="M316 96 H684 V264 H316 Z" pathLength="100" class="p" stroke="#f2c14e" stroke-dasharray="3 100" style="animation-duration:9s;animation-delay:-3s"/>
+<path d="M316 96 H684 V264 H316 Z" pathLength="100" class="p" stroke="#f2c14e" stroke-dasharray="3 100" style="animation-duration:9s;animation-delay:-6s"/>
+<path d="M316 96 H684 V264 H316 Z" pathLength="100" class="r" stroke="#7fd1c4" stroke-dasharray="3 100" style="animation-duration:12s;animation-delay:-2s"/>
+<path d="M316 96 H684 V264 H316 Z" pathLength="100" class="r" stroke="#7fd1c4" stroke-dasharray="3 100" style="animation-duration:12s;animation-delay:-8s"/>
+<path d="M262 108 H316" pathLength="100" class="p" stroke="#b9a4ff" stroke-dasharray="12 100" style="animation-duration:3.2s;animation-delay:0.0s"/>
+<path d="M33 92 H50" pathLength="100" class="p" stroke="#b9a4ff" stroke-dasharray="12 100" style="animation-duration:2.2s;animation-delay:0.0s"/>
+<path d="M262 250 H316" pathLength="100" class="r" stroke="#7fd1c4" stroke-dasharray="12 100" style="animation-duration:3.2s;animation-delay:-0.8s"/>
+<path d="M33 246 H50" pathLength="100" class="p" stroke="#7fd1c4" stroke-dasharray="12 100" style="animation-duration:2.2s;animation-delay:-0.5s"/>
+<path d="M738 108 H684" pathLength="100" class="p" stroke="#f2c14e" stroke-dasharray="12 100" style="animation-duration:3.2s;animation-delay:-1.6s"/>
+<path d="M950 92 H967" pathLength="100" class="r" stroke="#f2c14e" stroke-dasharray="12 100" style="animation-duration:2.2s;animation-delay:-1.0s"/>
+<path d="M738 250 H684" pathLength="100" class="r" stroke="#ff8fb1" stroke-dasharray="12 100" style="animation-duration:3.2s;animation-delay:-2.4000000000000004s"/>
+<path d="M950 246 H967" pathLength="100" class="r" stroke="#ff8fb1" stroke-dasharray="12 100" style="animation-duration:2.2s;animation-delay:-1.5s"/>
+<path d="M416 84 V96" pathLength="100" class="r" stroke="#7fd1c4" stroke-dasharray="12 100" style="animation-duration:1.6s;animation-delay:0.0s"/>
+<path d="M584 84 V96" pathLength="100" class="p" stroke="#b9a4ff" stroke-dasharray="12 100" style="animation-duration:1.6s;animation-delay:-0.4s"/>
+<path d="M416 276 V264" pathLength="100" class="r" stroke="#7fd1c4" stroke-dasharray="12 100" style="animation-duration:1.6s;animation-delay:-0.8s"/>
+<path d="M584 276 V264" pathLength="100" class="p" stroke="#ff9a6b" stroke-dasharray="12 100" style="animation-duration:1.6s;animation-delay:-1.2000000000000002s"/>
+<rect x="14" y="12" width="972" height="336" rx="4" fill="url(#sheen)"/>
+</svg>
