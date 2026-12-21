@@ -1,4 +1,4 @@
-"""Draws assets/chip.svg, the profile header. Run from the repo root: python scripts/chip_header.py"""
+"""Draws assets/chip-v2.svg, the profile header. Run from the repo root: python scripts/chip_header.py"""
 W,H=1000,360
 o=[];A=o.append
 A(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Justin Lo drawn as a chip floorplan. The core in the middle is Justin; around it on a ring bus sit RTL Systems Architect at Altera, Embedded Systems at EDL, Head of Electronics at UofT HPVDT, Healfy, the RC rover, the FPGA synth, the squat judge and the SSB demodulator.">')
@@ -18,6 +18,7 @@ A('''<defs><style>
 <pattern id="cells" width="6" height="5" patternUnits="userSpaceOnUse"><rect width="6" height="1.3" fill="#fff" opacity=".07"/><rect y="1.3" width="2" height="3.7" fill="#fff" opacity=".035"/></pattern>
 <pattern id="sram" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="3.6" height="3.6" x=".7" y=".7" fill="#fff" opacity=".12"/></pattern>
 <pattern id="diag" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.4" height="7" fill="#fff" opacity=".08"/></pattern>
+<linearGradient id="m1" gradientUnits="userSpaceOnUse" x1="0" y1="144" x2="0" y2="181"><stop offset="0" stop-color="#f6ebc8"/><stop offset="1" stop-color="#d6b86e"/></linearGradient>
 <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2340"/><stop offset="1" stop-color="#1a2a33"/></linearGradient>
 <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".05"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#9a7cff" stop-opacity=".06"/></linearGradient>
 </defs>''')
@@ -113,7 +114,30 @@ A(f'<rect x="{CX0}" y="{CY0}" width="{CX1-CX0}" height="{CY1-CY0}" fill="url(#ce
 A(f'<rect x="{CX0}" y="{CY0}" width="{CX1-CX0}" height="{CY1-CY0}" fill="none" stroke="#c9a24a" stroke-width="1.5" opacity=".9"/>')
 A(f'<text x="{CX0+9}" y="{CY0+15}" class="m">CORE0</text>')
 A(f'<text x="{CX1-9}" y="{CY0+15}" class="m" text-anchor="end">JL-0502 · REV B · 2026</text>')
-A(f'<text x="{(CX0+CX1)//2}" y="{CY0+78}" class="n" text-anchor="middle">JUSTIN LO</text>')
+GLYPHS={'J':["..###","...#.","...#.","...#.","...#.","#..#.",".##.."],
+ 'U':["#...#"]*6+[".###."],
+ 'S':[".####","#....","#....",".###.","....#","....#","####."],
+ 'T':["#####"]+["..#.."]*6,
+ 'I':["#####"]+["..#.."]*5+["#####"],
+ 'N':["#...#","##..#","#.#.#","#..##","#...#","#...#","#...#"],
+ 'L':["#...."]*6+["#####"],
+ 'O':[".###.","#...#","#...#","#...#","#...#","#...#",".###."],' ':["....."]*7}
+def layout_text(txt,cx,top,cell):
+    width=(len(txt)*6-1)*cell; x0=cx-width/2
+    for k,ch in enumerate(txt):
+        g=GLYPHS[ch]; gx=x0+k*6*cell
+        for r,row in enumerate(g):
+            for c,v in enumerate(row):
+                if v=='#':
+                    A(f'<rect x="{gx+c*cell:.1f}" y="{top+r*cell:.1f}" width="{cell+0.3:.1f}" height="{cell+0.3:.1f}" fill="url(#m1)"/>')
+        # contact/via dots on stroke ends, like metal with vias
+    for k,ch in enumerate(txt):
+        g=GLYPHS[ch]; gx=x0+k*6*cell
+        for r,row in enumerate(g):
+            for c,v in enumerate(row):
+                if v=='#' and (r*5+c)%4==1:
+                    A(f'<rect x="{gx+c*cell+cell*0.32:.1f}" y="{top+r*cell+cell*0.32:.1f}" width="{cell*0.36:.1f}" height="{cell*0.36:.1f}" fill="#7a6331" opacity=".55"/>')
+layout_text("JUSTIN LO",(CX0+CX1)//2,CY0+32,5.2)
 A(f'<text x="{(CX0+CX1)//2}" y="{CY0+102}" class="t" text-anchor="middle">ECE · UNIVERSITY OF TORONTO</text>')
 A(f'<text x="{(CX0+CX1)//2}" y="{CY0+118}" class="t" text-anchor="middle">RTL · FPGA · PCB · FIRMWARE</text>')
 # animated packets on top
@@ -121,4 +145,4 @@ for d,c,dur,delay,rev in TR:
     A(f'<path d="{d}" pathLength="100" class="{"r" if rev else "p"}" stroke="{c}" stroke-dasharray="10 100" style="animation-duration:{dur}s;animation-delay:{delay}s"/>')
 A(f'<rect x="{dx}" y="{dy}" width="{dw}" height="{dh}" rx="4" fill="url(#sheen)"/>')
 A('</svg>')
-open('assets/chip.svg','w').write('\n'.join(o)+'\n')
+open('assets/chip-v2.svg','w').write('\n'.join(o)+'\n')

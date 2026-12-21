@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/chip.svg" alt="Justin Lo drawn as a chip floorplan: Justin is the core, wired by routed buses to RTL Systems Architect at Altera, Embedded Systems at EDL, Head of Electronics at UofT HPVDT, Healfy, the RC rover, the FPGA synth, the squat judge and the SSB demodulator" width="100%">
+  <img src="assets/chip-v2.svg" alt="Justin Lo drawn as a chip floorplan: Justin is the core, wired by routed buses to RTL Systems Architect at Altera, Embedded Systems at EDL, Head of Electronics at UofT HPVDT, Healfy, the RC rover, the FPGA synth, the squat judge and the SSB demodulator" width="100%">
 </p>
 
 <p align="center">
