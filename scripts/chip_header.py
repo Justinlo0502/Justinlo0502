@@ -1,4 +1,4 @@
-"""Draws assets/chip-v2.svg, the profile header. Run from the repo root: python scripts/chip_header.py"""
+"""Draws assets/chip-v3.svg, the profile header. Run from the repo root: python scripts/chip_header.py"""
 W,H=1000,360
 o=[];A=o.append
 A(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Justin Lo drawn as a chip floorplan. The core in the middle is Justin; around it on a ring bus sit RTL Systems Architect at Altera, Embedded Systems at EDL, Head of Electronics at UofT HPVDT, Healfy, the RC rover, the FPGA synth, the squat judge and the SSB demodulator.">')
@@ -18,7 +18,6 @@ A('''<defs><style>
 <pattern id="cells" width="6" height="5" patternUnits="userSpaceOnUse"><rect width="6" height="1.3" fill="#fff" opacity=".07"/><rect y="1.3" width="2" height="3.7" fill="#fff" opacity=".035"/></pattern>
 <pattern id="sram" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="3.6" height="3.6" x=".7" y=".7" fill="#fff" opacity=".12"/></pattern>
 <pattern id="diag" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.4" height="7" fill="#fff" opacity=".08"/></pattern>
-<linearGradient id="m1" gradientUnits="userSpaceOnUse" x1="0" y1="144" x2="0" y2="181"><stop offset="0" stop-color="#f6ebc8"/><stop offset="1" stop-color="#d6b86e"/></linearGradient>
 <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2340"/><stop offset="1" stop-color="#1a2a33"/></linearGradient>
 <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".05"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#9a7cff" stop-opacity=".06"/></linearGradient>
 </defs>''')
@@ -114,30 +113,9 @@ A(f'<rect x="{CX0}" y="{CY0}" width="{CX1-CX0}" height="{CY1-CY0}" fill="url(#ce
 A(f'<rect x="{CX0}" y="{CY0}" width="{CX1-CX0}" height="{CY1-CY0}" fill="none" stroke="#c9a24a" stroke-width="1.5" opacity=".9"/>')
 A(f'<text x="{CX0+9}" y="{CY0+15}" class="m">CORE0</text>')
 A(f'<text x="{CX1-9}" y="{CY0+15}" class="m" text-anchor="end">JL-0502 · REV B · 2026</text>')
-GLYPHS={'J':["..###","...#.","...#.","...#.","...#.","#..#.",".##.."],
- 'U':["#...#"]*6+[".###."],
- 'S':[".####","#....","#....",".###.","....#","....#","####."],
- 'T':["#####"]+["..#.."]*6,
- 'I':["#####"]+["..#.."]*5+["#####"],
- 'N':["#...#","##..#","#.#.#","#..##","#...#","#...#","#...#"],
- 'L':["#...."]*6+["#####"],
- 'O':[".###.","#...#","#...#","#...#","#...#","#...#",".###."],' ':["....."]*7}
-def layout_text(txt,cx,top,cell):
-    width=(len(txt)*6-1)*cell; x0=cx-width/2
-    for k,ch in enumerate(txt):
-        g=GLYPHS[ch]; gx=x0+k*6*cell
-        for r,row in enumerate(g):
-            for c,v in enumerate(row):
-                if v=='#':
-                    A(f'<rect x="{gx+c*cell:.1f}" y="{top+r*cell:.1f}" width="{cell+0.3:.1f}" height="{cell+0.3:.1f}" fill="url(#m1)"/>')
-        # contact/via dots on stroke ends, like metal with vias
-    for k,ch in enumerate(txt):
-        g=GLYPHS[ch]; gx=x0+k*6*cell
-        for r,row in enumerate(g):
-            for c,v in enumerate(row):
-                if v=='#' and (r*5+c)%4==1:
-                    A(f'<rect x="{gx+c*cell+cell*0.32:.1f}" y="{top+r*cell+cell*0.32:.1f}" width="{cell*0.36:.1f}" height="{cell*0.36:.1f}" fill="#7a6331" opacity=".55"/>')
-layout_text("JUSTIN LO",(CX0+CX1)//2,CY0+32,5.2)
+# "JUSTIN LO" in JetBrains Mono Bold (OFL), converted to outlines so it renders the same everywhere.
+NAME_PATH="M13.5 0.5Q7.95 0.5 4.725 -2.5500000000000003Q1.5 -5.6000000000000005 1.5 -10.8H7.75Q7.75 -8.1 9.275 -6.525Q10.8 -4.95 13.5 -4.95Q16.150000000000002 -4.95 17.700000000000003 -6.5Q19.25 -8.05 19.25 -10.75V-36.5H25.5V-10.75Q25.5 -5.550000000000001 22.275 -2.5250000000000004Q19.05 0.5 13.5 0.5ZM45.0 0.5Q39.65 0.5 36.625 -2.4250000000000003Q33.6 -5.3500000000000005 33.6 -10.4V-36.5H39.9V-10.450000000000001Q39.9 -7.8500000000000005 41.2 -6.4Q42.5 -4.95 45.0 -4.95Q47.45 -4.95 48.775000000000006 -6.4Q50.1 -7.8500000000000005 50.1 -10.450000000000001V-36.5H56.400000000000006V-10.4Q56.400000000000006 -5.3500000000000005 53.400000000000006 -2.4250000000000003Q50.400000000000006 0.5 45.0 0.5ZM75.15 0.5Q71.45 0.5 68.67500000000001 -0.8Q65.9 -2.1 64.375 -4.525Q62.85 -6.95 62.85 -10.3H69.0Q69.0 -7.8500000000000005 70.675 -6.4Q72.35 -4.95 75.15 -4.95Q77.85 -4.95 79.425 -6.375Q81.0 -7.800000000000001 81.0 -10.200000000000001Q81.0 -12.0 79.975 -13.375Q78.95 -14.75 77.05 -15.25L72.15 -16.5Q68.2 -17.5 65.9 -20.25Q63.6 -23.0 63.6 -26.8Q63.6 -31.450000000000003 66.65 -34.225Q69.7 -37.0 74.8 -37.0Q78.25 -37.0 80.825 -35.75Q83.4 -34.5 84.80000000000001 -32.225Q86.2 -29.950000000000003 86.2 -26.900000000000002H80.1Q80.1 -29.0 78.65 -30.3Q77.2 -31.6 74.8 -31.6Q72.45 -31.6 71.075 -30.325000000000003Q69.7 -29.05 69.7 -27.0Q69.7 -25.3 70.67500000000001 -24.200000000000003Q71.65 -23.1 73.4 -22.6L78.45 -21.35Q82.5 -20.35 84.825 -17.35Q87.15 -14.350000000000001 87.15 -10.200000000000001Q87.15 -6.95 85.67500000000001 -4.55Q84.2 -2.15 81.5 -0.825Q78.8 0.5 75.15 0.5ZM101.85 0.0V-30.85H92.3V-36.5H117.7V-30.85H108.15V0.0ZM124.5 0.0V-5.65H131.85V-30.85H124.5V-36.5H145.5V-30.85H138.15V-5.65H145.5V0.0ZM153.6 0.0V-36.5H161.25L171.4 -7.0Q171.25 -8.6 171.1 -10.775Q170.95 -12.950000000000001 170.825 -15.2Q170.7 -17.45 170.7 -19.200000000000003V-36.5H176.4V0.0H168.75L158.7 -29.5Q158.8 -28.05 158.95 -26.0Q159.1 -23.950000000000003 159.2 -21.800000000000004Q159.3 -19.650000000000002 159.3 -17.85V0.0ZM216.05 0.0V-36.5H222.3V-5.65H237.8V0.0ZM255.0 0.5Q249.75 0.5 246.675 -2.5Q243.6 -5.5 243.6 -10.8V-25.700000000000003Q243.6 -31.0 246.675 -34.0Q249.75 -37.0 255.0 -37.0Q260.25 -37.0 263.325 -34.0Q266.4 -31.0 266.4 -25.75V-10.8Q266.4 -5.5 263.325 -2.5Q260.25 0.5 255.0 0.5ZM255.0 -5.0Q257.55 -5.0 258.85 -6.375Q260.15 -7.75 260.15 -10.3V-26.200000000000003Q260.15 -28.75 258.85 -30.125Q257.55 -31.5 255.0 -31.5Q252.45 -31.5 251.14999999999998 -30.125Q249.85 -28.75 249.85 -26.200000000000003V-10.3Q249.85 -7.75 251.14999999999998 -6.375Q252.45 -5.0 255.0 -5.0Z"
+A(f'<path transform="translate({(CX0+CX1)/2-135:.1f} {CY0+76})" d="{NAME_PATH}" fill="#f3e9cf"/>')
 A(f'<text x="{(CX0+CX1)//2}" y="{CY0+102}" class="t" text-anchor="middle">ECE · UNIVERSITY OF TORONTO</text>')
 A(f'<text x="{(CX0+CX1)//2}" y="{CY0+118}" class="t" text-anchor="middle">RTL · FPGA · PCB · FIRMWARE</text>')
 # animated packets on top
@@ -145,4 +123,4 @@ for d,c,dur,delay,rev in TR:
     A(f'<path d="{d}" pathLength="100" class="{"r" if rev else "p"}" stroke="{c}" stroke-dasharray="10 100" style="animation-duration:{dur}s;animation-delay:{delay}s"/>')
 A(f'<rect x="{dx}" y="{dy}" width="{dw}" height="{dh}" rx="4" fill="url(#sheen)"/>')
 A('</svg>')
-open('assets/chip-v2.svg','w').write('\n'.join(o)+'\n')
+open('assets/chip-v3.svg','w').write('\n'.join(o)+'\n')
