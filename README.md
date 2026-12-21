@@ -1,6 +1,6 @@
-<h1 align="center">Justin Lo</h1>
-
-<p align="center"><b>RTL · FPGA · PCB design · embedded firmware</b></p>
+<p align="center">
+  <img src="assets/header.svg" alt="Justin Lo, drawn as a die shot: floorplan blocks for PCIe DMA at Altera, HPVDT, the RC rover, the FPGA synth, Healfy, a music cache, and a Man United coprocessor that is still being debugged" width="100%">
+</p>
 
 <p align="center">
   <a href="https://www.justinchlo.ca"><img src="https://img.shields.io/badge/visit-justinchlo.ca-b4573a?style=for-the-badge" alt="Visit justinchlo.ca"></a>
