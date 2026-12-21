@@ -10,7 +10,7 @@
 
 Hi, I'm Justin, an Electrical and Computer Engineering student at the University of Toronto. Currently, I'm on PEY (16-month internship) @ Altera Corp. working on RTL Systems Solution Design (+DV..). Before that I spent a summer at Engineering Design Lab building embedded systems for micromobility solutions.
 
-<img src="assets/contributions-3d.svg" alt="My GitHub contributions over the last year as a 3D isometric calendar" width="100%">
+<img src="assets/contributions-3d-turntable.svg" alt="My GitHub contributions over the last year as a slowly spinning 3D calendar" width="100%">
 
 ## RTL
 
