@@ -1,0 +1,34 @@
+name: Contribution calendar
+
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/contributions.py
+      - .github/workflows/contributions.yml
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Draw calendar
+        env:
+          # Add a CONTRIB_TOKEN secret (classic PAT with read:user) to also count private contributions.
+          GITHUB_TOKEN: ${{ secrets.CONTRIB_TOKEN || github.token }}
+        run: python scripts/contributions.py "${{ github.repository_owner }}" assets
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contributions.svg assets/contributions-dark.svg assets/contributions-3d.svg
+          git diff --cached --quiet || git commit -m "Redraw contribution calendar"
+          git push
