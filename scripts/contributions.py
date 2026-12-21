@@ -98,6 +98,62 @@ def draw(cal, t, today):
     return "\n".join(out) + "\n"
 
 
+def draw_3d(cal, today):
+    """Isometric 3D version, in the header's chip colours."""
+    days = [d for w in cal["weeks"] for d in w["contributionDays"]]
+    weeks = cal["weeks"]
+    W, H = 1000, 400
+    ox, oy = 215, 150
+    ux, uy, vx, vy = 13.0, 3.2, -6.2, 5.6  # one week to the right, one weekday down-left
+    top = ["#2a2d38", "#6b5523", "#9c7a2e", "#d1a541", "#ffd36a"]
+    maxn = max([d["contributionCount"] for d in days] + [1])
+
+    def shade(hexc, k):
+        r, g, b = (int(hexc[i:i + 2], 16) for i in (1, 3, 5))
+        return "#%02x%02x%02x" % (int(r * k), int(g * k), int(b * k))
+
+    bars = []
+    for i, w in enumerate(weeks):
+        for d in w["contributionDays"]:
+            n = d["contributionCount"]
+            lvl = LEVELS.index(d["contributionLevel"])
+            z = 2 if n == 0 else 4 + 70 * (n / maxn) ** 0.6
+            bars.append((i * uy + d["weekday"] * vy, i, d["weekday"], z, top[lvl], n, d["date"]))
+    bars.sort()
+    out = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
+        f'aria-label="{cal["totalContributions"]:,} contributions in the last year, drawn as a 3D isometric calendar">',
+        "<style>.h{font:700 22px 'JetBrains Mono',ui-monospace,Consolas,monospace;fill:#f3e9cf}"
+        ".m{font:400 11px 'JetBrains Mono',ui-monospace,Consolas,monospace;fill:#a59a80;letter-spacing:1px}</style>",
+        f'<rect width="{W}" height="{H}" rx="14" fill="#0e0f13"/>',
+    ]
+    for _, i, wd, z, col, n, date in bars:
+        x = ox + i * ux + wd * vx
+        y = oy + i * uy + wd * vy
+        g = 0.82  # gap between bars
+        a = (x, y - z); b = (x + ux * g, y + uy * g - z)
+        cc = (x + (ux + vx) * g, y + (uy + vy) * g - z); dd = (x + vx * g, y + vy * g - z)
+        pts = lambda P: " ".join(f"{px:.1f},{py:.1f}" for px, py in P)
+        left = [dd, cc, (cc[0], cc[1] + z), (dd[0], dd[1] + z)]
+        right = [cc, b, (b[0], b[1] + z), (cc[0], cc[1] + z)]
+        out.append(f'<g><title>{n} on {date}</title><polygon points="{pts(left)}" fill="{shade(col, .62)}"/>'
+                   f'<polygon points="{pts(right)}" fill="{shade(col, .45)}"/><polygon points="{pts([a, b, cc, dd])}" fill="{col}"/></g>')
+    # stats
+    counts = [d["contributionCount"] for d in days]
+    streak = best = 0
+    for n in counts:
+        streak = streak + 1 if n else 0
+        best = max(best, streak)
+    busiest = max(days, key=lambda d: d["contributionCount"])
+    out.append(f'<text x="40" y="58" class="h">{cal["totalContributions"]:,} contributions</text>')
+    out.append('<text x="40" y="80" class="m">IN THE LAST YEAR</text>')
+    out.append(f'<text x="{W - 40}" y="44" class="m" text-anchor="end">LONGEST STREAK  {best} DAYS</text>')
+    out.append(f'<text x="{W - 40}" y="62" class="m" text-anchor="end">BUSIEST DAY  {busiest["contributionCount"]} · {busiest["date"]}</text>')
+    out.append(f'<text x="{W - 40}" y="80" class="m" text-anchor="end">REDRAWN DAILY · {today}</text>')
+    out.append("</svg>")
+    return "\n".join(out) + "\n"
+
+
 def main():
     login, outdir = sys.argv[1], sys.argv[2]
     token = os.environ.get("GITHUB_TOKEN") or sys.exit("GITHUB_TOKEN is not set")
@@ -106,6 +162,8 @@ def main():
     for name, theme in THEMES.items():
         with open(os.path.join(outdir, name), "w") as f:
             f.write(draw(cal, theme, today))
+    with open(os.path.join(outdir, "contributions-3d.svg"), "w") as f:
+        f.write(draw_3d(cal, today))
 
 
 if __name__ == "__main__":

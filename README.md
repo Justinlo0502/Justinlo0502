@@ -12,10 +12,7 @@ Hi, I'm Justin. I study electrical and computer engineering at U of T, and this 
 
 Most of what I make ends up as a board, a bitstream, or both. On campus I lead electronics on the Human Powered Vehicle Design Team. Off the clock it's alto sax, dragon boat, the gym, and watching Manchester United find new ways to lose.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
-  <img src="assets/contributions.svg" alt="My GitHub contribution calendar for the last year" width="100%">
-</picture>
+<img src="assets/contributions-3d.svg" alt="My GitHub contributions over the last year as a 3D isometric calendar" width="100%">
 
 ## RTL
 
@@ -48,5 +45,12 @@ I'm Head of Electronics on the [University of Toronto Human Powered Vehicle Desi
 - **Typhoon speed & cadence** ([typhoon_speed_cadence](https://github.com/hpvdt/typhoon_speed_cadence)): board work, firmware, and CAN prototype code.
 - **Typhoon environmentals** ([typhoon_environmentals](https://github.com/hpvdt/typhoon_environmentals)): board revisions and production files.
 - **Data downlink** ([downlink](https://github.com/hpvdt/downlink)): rerouted and finalized the Rev 2 board, including the debugger header.
+
+## Contribution calendar
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
+  <img src="assets/contributions.svg" alt="My GitHub contribution calendar for the last year" width="100%">
+</picture>
 
 <sub>Usually found in SystemVerilog, C, KiCad, Python or TypeScript. Sometimes in a practice room. More at <a href="https://www.justinchlo.ca">justinchlo.ca</a>.</sub>
