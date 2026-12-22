@@ -352,6 +352,7 @@
 <g><title>0 on 2026-11-26</title><polygon points="809.1,328.6 819.8,331.2 819.8,333.2 809.1,330.6" fill="#1a1b22"/><polygon points="819.8,331.2 824.9,326.6 824.9,328.6 819.8,333.2" fill="#121419"/><polygon points="814.2,324.0 824.9,326.6 819.8,331.2 809.1,328.6" fill="#2a2d38"/></g>
 <g><title>3 on 2026-12-09</title><polygon points="841.3,300.7 852.0,303.4 852.0,334.0 841.3,331.4" fill="#604b1c"/><polygon points="852.0,303.4 857.1,298.8 857.1,329.4 852.0,334.0" fill="#463614"/><polygon points="846.4,296.1 857.1,298.8 852.0,303.4 841.3,300.7" fill="#9c7a2e"/></g>
 <g><title>0 on 2026-11-07</title><polygon points="757.7,330.2 768.4,332.8 768.4,334.8 757.7,332.2" fill="#1a1b22"/><polygon points="768.4,332.8 773.5,328.2 773.5,330.2 768.4,334.8" fill="#121419"/><polygon points="762.8,325.6 773.5,328.2 768.4,332.8 757.7,330.2" fill="#2a2d38"/></g>
+<g><title>0 on 2026-12-22</title><polygon points="873.5,330.2 884.2,332.8 884.2,334.8 873.5,332.2" fill="#1a1b22"/><polygon points="884.2,332.8 889.3,328.2 889.3,330.2 884.2,334.8" fill="#121419"/><polygon points="878.6,325.6 889.3,328.2 884.2,332.8 873.5,330.2" fill="#2a2d38"/></g>
 <g><title>0 on 2026-11-20</title><polygon points="789.9,331.0 800.6,333.6 800.6,335.6 789.9,333.0" fill="#1a1b22"/><polygon points="800.6,333.6 805.7,329.0 805.7,331.0 800.6,335.6" fill="#121419"/><polygon points="795.0,326.4 805.7,329.0 800.6,333.6 789.9,331.0" fill="#2a2d38"/></g>
 <g><title>3 on 2026-12-03</title><polygon points="822.1,303.1 832.8,305.8 832.8,336.4 822.1,333.8" fill="#604b1c"/><polygon points="832.8,305.8 837.9,301.2 837.9,331.8 832.8,336.4" fill="#463614"/><polygon points="827.2,298.5 837.9,301.2 832.8,305.8 822.1,303.1" fill="#9c7a2e"/></g>
 <g><title>9 on 2026-12-16</title><polygon points="854.3,279.1 865.0,281.7 865.0,337.2 854.3,334.6" fill="#9e8241"/><polygon points="865.0,281.7 870.1,277.1 870.1,332.6 865.0,337.2" fill="#725e2f"/><polygon points="859.4,274.5 870.1,277.1 865.0,281.7 854.3,279.1" fill="#ffd36a"/></g>
@@ -371,5 +372,5 @@
 <text x="40" y="80" class="m">IN THE LAST YEAR</text>
 <text x="960" y="44" class="m" text-anchor="end">LONGEST STREAK  9 DAYS</text>
 <text x="960" y="62" class="m" text-anchor="end">BUSIEST DAY  15 · 2026-12-02</text>
-<text x="960" y="80" class="m" text-anchor="end">REDRAWN DAILY · 2026-12-21</text>
+<text x="960" y="80" class="m" text-anchor="end">REDRAWN DAILY · 2026-12-22</text>
 </svg>
