@@ -13,7 +13,7 @@
 
 Also: [automatic irrigation board](https://github.com/Justinlo0502/automatic-irrigation-system) · [AT command receiver sim](https://github.com/Justinlo0502/ATcommand_receiver_simulation) · [STM32G431 bring-up](https://github.com/Justinlo0502/STM32G431RB_Test)
 
-## AI engineering
+## Others
 
 - **[Healfy](https://github.com/Justinlo0502/healfy)**: my own training dashboard. It pulls lifting from Hevy, runs from Strava, recovery from Garmin and weight from Renpho, works out training load and HR zones, and has a Claude-powered coach that answers questions about my data. `Next.js · TypeScript · Prisma · Postgres`
 - **[Bone fracture detection](https://github.com/Justinlo0502/APS360_bonefracture_detection)**: an APS360 project classifying X-rays from the MURA dataset. A baseline CNN against a fine-tuned ResNet50, with Grad-CAM to check the model is looking at the bone and not the label. `PyTorch`
